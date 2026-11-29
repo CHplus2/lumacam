@@ -381,7 +381,10 @@ a.pickup-tag:hover { border-color: var(--primary); text-decoration: none; }
 .feed-tabs button { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border: 0; border-radius: 10px; background: none; font: inherit; font-weight: 700; font-size: 0.95rem; color: var(--muted); cursor: pointer; white-space: nowrap; }
 .feed-tabs button.on { background: #fff; color: var(--text); box-shadow: var(--shadow); }
 .feed-tabs button.on svg { color: var(--primary); }
-.feed-hint { margin: 0 0 14px; font-size: 0.85rem; }
+.feed-head { min-height: 46px; }
+.feed-hint { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 14px; font-size: 0.85rem; min-height: 24px; }
+.feed-hint p { margin: 0; min-width: 0; }
+.feed-hint .link-more { flex: none; white-space: nowrap; font-size: 0.9rem; font-weight: 600; }
 .feed-panel { touch-action: pan-y; min-height: 160px; }
 
 /* Grid / list switch */

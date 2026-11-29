@@ -127,16 +127,17 @@ export default function Home() {
               Latest
             </button>
           </div>
-          <div className="section-actions">
-            <ViewToggle />
-            {tab === 'latest'
-              ? <Link to="/explore" className="link-more">View all <ArrowRight size={16} /></Link>
-              : forYou?.length > 0 && <button type="button" className="link-more btn-link" onClick={() => setPicking(true)}>Interests</button>}
-          </div>
+          {/* Only the toggle sits here, so it stays put when the tab changes. */}
+          <ViewToggle />
         </div>
-        <p className="muted section-hint feed-hint">
-          {tab === 'foryou' ? 'Based on what you follow. Swipe or tap Latest for everything new.' : 'Everything new on campus, newest first.'}
-        </p>
+        <div className="feed-hint">
+          <p className="muted">
+            {tab === 'foryou' ? 'Based on what you follow. Swipe or tap Latest for everything new.' : 'Everything new on campus, newest first.'}
+          </p>
+          {tab === 'latest'
+            ? <Link to="/explore" className="link-more">View all <ArrowRight size={16} /></Link>
+            : forYou?.length > 0 && <button type="button" className="link-more btn-link" onClick={() => setPicking(true)}>Edit interests</button>}
+        </div>
 
         <div id="panel-feed" role="tabpanel" aria-labelledby={tab === 'foryou' ? 'tab-foryou' : 'tab-latest'}
           className="feed-panel" {...swipe}>
