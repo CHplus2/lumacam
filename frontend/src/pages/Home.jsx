@@ -132,7 +132,7 @@ export default function Home() {
         </div>
         <div className="feed-hint">
           <p className="muted">
-            {tab === 'foryou' ? 'Based on what you follow. Swipe or tap Latest for everything new.' : 'Everything new on campus, newest first.'}
+            {tab === 'foryou' ? 'Picked from what you follow.' : 'Everything new on campus, newest first.'}
           </p>
           {tab === 'latest'
             ? <Link to="/explore" className="link-more">View all <ArrowRight size={16} /></Link>
